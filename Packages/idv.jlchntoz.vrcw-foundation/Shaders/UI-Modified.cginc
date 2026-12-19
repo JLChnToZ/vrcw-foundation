@@ -91,6 +91,10 @@ float4 _MainTex_ST;
     float _AspectRatioMatch;
 #endif
 
+#ifdef _BILLBOARD
+    float _FaceToCam;
+#endif
+
 #ifndef GEOM_SUPPORT
     int _Cull;
 #endif
@@ -117,7 +121,7 @@ v2f vert(appdata_t v, uint vertID : SV_VertexID) {
     #endif
 
     #ifdef _BILLBOARD
-        localpos = mul(billboard(), localpos);
+        localpos = mul(billboard(_FaceToCam), localpos);
     #endif
 
     #if defined(UNITY_UI_CLIP_RECT) || defined(_DOUBLE_SIDED)

@@ -195,6 +195,7 @@ namespace JLChnToZ.VRCW.Foundation.Editor {
                     break;
                 case 2:
                     EditorGUILayout.HelpBox(locale["UIModified.Help.Billboard"], MessageType.Info);
+                    FindAndDrawProperty("_FaceToCam", locale["UIModified.FaceToCam"]);
                     break;
                 case 3: {
                         var canvasRect = FindProperty("_CanvasRect");

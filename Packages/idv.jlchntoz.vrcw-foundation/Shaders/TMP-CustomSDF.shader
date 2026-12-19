@@ -22,6 +22,8 @@
         [Toggle(_BILLBOARD)] _Billboard ("Billboard (Require Zero Rotation On Transform)", Int) = 0
         [Toggle(_SCREENSPACE_OVERLAY)] _ScreenSpaceOverlay ("Screen Space Overlay", Int) = 0
 
+        _FaceToCam ("Face to Camera Blend", Range(0, 1)) = 1
+
         [Header(Screenspace Overlay Settings)]
         _CanvasRect ("Canvas Rect", Vector) = (0, 0, 1, 1)
         _AspectRatioMatch ("Aspect Ratio Match (0 = Width, 1 = Height)", Range(0, 1)) = 0.5
@@ -53,6 +55,7 @@
             "IgnoreProjector" = "True"
             "RenderType" = "Transparent"
             "PreviewType" = "Plane"
+            "DisableBatching" = "True"
         }
 
         Stencil {
